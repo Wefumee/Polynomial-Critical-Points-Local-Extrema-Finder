@@ -1,7 +1,7 @@
 # Polynomial-Critical-Points-Local-Extrema-Finder
 
 ## About the project
-
+ 
 This is my final project for Programming Logic and Design. It is a Java console program that finds the critical points of a polynomial and checks if they are local minimum or maximum points.
 It can also evaluate the function and its derivatives and display them in a table.
 
